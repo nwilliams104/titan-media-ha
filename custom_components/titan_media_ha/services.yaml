@@ -1,0 +1,19 @@
+play_media:
+  name: Play Media
+  description: Play media on a target device via Plex
+  fields:
+    rating_key:
+      name: Rating Key
+      description: Plex media rating key
+      required: true
+      example: "12345"
+      selector:
+        text:
+    target:
+      name: Target Entity
+      description: Media player entity to play on
+      required: true
+      example: "media_player.living_room_tv"
+      selector:
+        entity:
+          domain: media_player

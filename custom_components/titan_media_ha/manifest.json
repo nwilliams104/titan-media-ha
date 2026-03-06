@@ -1,0 +1,12 @@
+{
+  "domain": "titan_media_ha",
+  "name": "Titan Media HA",
+  "version": "2.3.1",
+  "documentation": "https://github.com/nwilliams104/titan-media-ha",
+  "issue_tracker": "https://github.com/nwilliams104/titan-media-ha/issues",
+  "dependencies": ["http", "frontend"],
+  "codeowners": ["@nwilliams104"],
+  "iot_class": "local_polling",
+  "integration_type": "hub",
+  "requirements": ["aiohttp"]
+}
